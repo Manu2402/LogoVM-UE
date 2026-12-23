@@ -77,7 +77,7 @@ A Blueprint Function Library exposes nodes to execute LOGO programs — either s
 </details>
 
 **Available colors:**
-`0` White · `1` Black · `2` Red · `3` Blue · `4` Green · `5` Yellow · `6` Cyan · `7` Magenta · `8` Orange
+`0` White · `1` Black · `2` Red · `3` Green · `4` Blue · `5` Yellow · `6` Cyan · `7` Magenta · `8` Orange
 
 **Example**
 
