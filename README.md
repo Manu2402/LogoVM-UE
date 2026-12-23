@@ -7,8 +7,8 @@
 ![Type](https://img.shields.io/badge/Type-Editor%20Plugin-lightgrey)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
-![Second example render](https://github.com/user-attachments/assets/b71ce2dd-2e25-4833-acf9-8d3fdde68e22)<br>
-*A second pass showing nested pen-up/pen-down movement and color switching.*
+![Example LOGO render](https://github.com/user-attachments/assets/382fd359-90d8-4ffc-bf55-9e8b00e84a71)<br/>
+*Output generated from the [LOGO script](#usage) in the Usage section.*
 
 ## 🔎 overview/
 
@@ -55,6 +55,9 @@ Drag and drop a `.logo` file into the editor to generate a texture from it, with
 **Run LOGO from Blueprints (Runtime):**
 A Blueprint Function Library exposes nodes to execute LOGO programs — either single commands or a full script from a file path.
 
+![Blueprint nodes that execute LOGO](https://github.com/user-attachments/assets/b71ce2dd-2e25-4833-acf9-8d3fdde68e22)<br/>
+*The two Blueprint nodes: running LOGO from a content string and from a file path.*
+
 <details>
 <summary><b>Available commands</b></summary>
 
@@ -78,8 +81,7 @@ A Blueprint Function Library exposes nodes to execute LOGO programs — either s
 
 **Example**
 
-![Example LOGO render](https://github.com/user-attachments/assets/382fd359-90d8-4ffc-bf55-9e8b00e84a71)
-*Output generated from the LOGO script below.*
+This script draws the two squares shown at the top of the page:
 
 ```
 cs
